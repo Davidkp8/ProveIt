@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage[style=numeric,backend=biber]{biblatex}
+\usepackage{hyperref}
+\addbibresource{refs.bib}
+\title{Water loss in the Elmside network}
+\author{R. Okafor}
+\date{December 2026}
+\begin{document}
+\maketitle
+\tableofcontents
+
+\section{Introduction}
+The Elmside network loses more water at night than expected. This report compares four pressure settings
+and follows the method of Lambert~\cite{lambert1999}. The layout is shown in Figure~\ref{fig:layout} and
+the results are in Table~\ref{tab:result}.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[box/.style={draw,minimum width=2.6cm,minimum height=1cm}]
+  \node[box] (r) at (0,0) {Reservoir};
+  \node[box] (p) at (4.2,0) {Pump station};
+  \node[box] (z) at (8.4,0) {Zone A};
+  \draw[->] (r) -- (p) node[midway,above] {main pipe, 400 mm};
+  \draw[->] (p) -- (z) node[midway,above] {branch, 150 mm};
+  \node at (4.2,-1.2) {Flow meter M1};
+  \node at (5.1,-1.3) {Pressure valve V1};
+\end{tikzpicture}
+\caption{Layout of the test area.}
+\label{fig:layout}
+\end{figure}
+
+\section{Effect of $P^{1.5}$ on leakage}
+Leakage grows with pressure as
+\begin{equation}
+L = L_0 \left(\frac{P}{P_0}\right)^{1.5}. \label{eq:leak}
+\end{equation}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrrl}
+\toprule
+Setting & Pressure (bar) & Night flow (m$^3$/h) & Loss (\%) & Repairs per month & What the operators reported during the test \\
+\midrule
+Current & 5.2 & 41.3 & 23.1 & 9 & Frequent complaints about noise in the pipes \\
+Reduced & 4.4 & 32.0 & 18.4 & 6 & No complaints \\
+Low & 3.6 & 23.7 & 14.2 & 4 & Weak showers on the upper floors \\
+Variable & 3.9 & 25.8 & 15.0 & 4 & No complaints \\
+\bottomrule
+\end{tabular}
+\caption{Results by pressure setting.}
+\label{tab:results}
+\end{table}
+
+Equation~\eqref{eq:leak} predicts a night flow of 32.1 m$^3$/h for the reduced setting, close to the
+measured value.
+
+\printbibliography
+\end{document}

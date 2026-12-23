@@ -1,0 +1,12 @@
+{
+  "name": "proveit",
+  "description": "Skills for checking your work before you hand it in or publish it",
+  "owner": { "name": "Davidkp8" },
+  "plugins": [
+    {
+      "name": "proveit",
+      "source": "./plugins/proveit",
+      "description": "Reviews ML evaluations and README figures, and builds LaTeX documents with Docker"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+2026-08-14 21:03:10 start  files=31
+2026-08-15 00:44:22 done   lines=212,406,118
+before: 27,611,204,887 bytes
+after: 5,634,939,772 bytes
+ratio: 4.900

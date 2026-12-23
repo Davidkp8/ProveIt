@@ -1,0 +1,10 @@
+{
+  "name": "proveit",
+  "version": "0.1.0",
+  "description": "Reviews ML evaluations and README figures, and builds LaTeX documents with Docker",
+  "author": { "name": "Davidkp8", "url": "https://github.com/Davidkp8" },
+  "homepage": "https://github.com/Davidkp8/ProveIt",
+  "repository": "https://github.com/Davidkp8/ProveIt",
+  "license": "MIT",
+  "keywords": ["data-leakage", "machine-learning", "reproducibility", "latex", "docker"]
+}

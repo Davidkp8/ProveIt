@@ -1,0 +1,7 @@
+{
+  "threshold": 0.72,
+  "f1": 0.909,
+  "errors": 366,
+  "exact_f1": 0.3455,
+  "exact_errors": 1561
+}

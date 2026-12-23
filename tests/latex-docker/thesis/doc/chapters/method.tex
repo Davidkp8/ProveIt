@@ -1,0 +1,17 @@
+\chapter{Method}
+Each parcel passes three sensors: \sensor{light}, \sensor{weight} and \sensor{height}. A parcel is accepted
+when its score is ≥ 0.8. The scoring rule comes from earlier work on conveyor belts~\cite{moreno2015}, and
+the sensors were calibrated as in~\cite{haugen2021}.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+  \draw[->] (0,0) -- (9,0) node[below] {Weight (kg)};
+  \draw[->] (0,0) -- (0,5) node[left] {Score};
+  \draw[thick] (0.3,0.4) -- (2,1.6) -- (4,3.1) -- (6,4.0) -- (8.4,4.5);
+  \draw[thick,dashed] (0.3,0.2) -- (2,0.9) -- (4,2.0) -- (6,3.2) -- (8.4,4.1);
+  \node[draw,fill=white,align=left] at (6.4,3.7) {solid: three sensors\\dashed: weight only};
+\end{tikzpicture}
+\caption{Score by weight.}
+\label{fig:score}
+\end{figure}
